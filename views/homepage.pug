@@ -1,0 +1,22 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1 📚 Books Library
+    a(href='/update-cobj') Add to this table
+    br
+    br
+    table(border='1')
+      thead
+        tr
+          th Name
+          th Author
+          th Genre
+      tbody
+        each book in books
+          tr
+            td= book.properties.nome
+            td= book.properties.autor
+            td= book.properties.genero

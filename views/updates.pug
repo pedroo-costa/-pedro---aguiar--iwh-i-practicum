@@ -1,0 +1,27 @@
+doctype html
+html
+  head
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1 Add a New Book
+    a(href='/') Return to the homepage
+    br
+    br
+    form(method='POST', action='/update-cobj')
+      label(for='nome') Book Title
+      br
+      input(type='text', id='nome', name='nome', required)
+      br
+      br
+      label(for='autor') Author
+      br
+      input(type='text', id='autor', name='autor', required)
+      br
+      br
+      label(for='genero') Genre
+      br
+      input(type='text', id='genero', name='genero', required)
+      br
+      br
+      button(type='submit') Add Book
